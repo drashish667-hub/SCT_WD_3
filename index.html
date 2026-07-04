@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Master</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="quiz-wrapper" id="quizWrapper">
+            <!-- Welcome Screen -->
+            <div class="screen welcome-screen" id="welcomeScreen">
+                <div class="welcome-content">
+                    <h1>Quiz Master</h1>
+                    <p class="subtitle">Test your knowledge across multiple topics</p>
+                    <div class="quiz-info">
+                        <div class="info-item">
+                            <span class="info-number">10</span>
+                            <span class="info-label">Questions</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-number">3</span>
+                            <span class="info-label">Question Types</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-number">∞</span>
+                            <span class="info-label">Attempts</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" id="startQuizBtn">Start Quiz</button>
+                </div>
+            </div>
+
+            <!-- Quiz Screen -->
+            <div class="screen quiz-screen" id="quizScreen">
+                <div class="quiz-header">
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progressBar"></div>
+                    </div>
+                    <div class="question-counter">
+                        <span id="questionNumber">1</span> of <span id="totalQuestions">10</span>
+                    </div>
+                </div>
+
+                <div class="quiz-content">
+                    <h2 class="question-title" id="questionTitle"></h2>
+                    
+                    <div class="answers-container" id="answersContainer"></div>
+                </div>
+
+                <div class="quiz-footer">
+                    <button class="btn btn-secondary" id="prevBtn" disabled>Previous</button>
+                    <button class="btn btn-primary" id="nextBtn">Next</button>
+                </div>
+            </div>
+
+            <!-- Results Screen -->
+            <div class="screen results-screen" id="resultsScreen">
+                <div class="results-content">
+                    <h2>Quiz Complete!</h2>
+                    
+                    <div class="score-circle">
+                        <div class="score-text">
+                            <span class="score-number" id="scoreNumber">0</span>
+                            <span class="score-label">%</span>
+                        </div>
+                    </div>
+
+                    <div class="score-details">
+                        <p><strong>Total Score:</strong> <span id="totalScore">0/10</span></p>
+                        <p><strong>Correct Answers:</strong> <span id="correctCount">0</span></p>
+                        <p><strong>Incorrect Answers:</strong> <span id="incorrectCount">0</span></p>
+                    </div>
+
+                    <div class="feedback" id="feedbackMessage"></div>
+
+                    <button class="btn btn-primary" id="retakeQuizBtn">Retake Quiz</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
